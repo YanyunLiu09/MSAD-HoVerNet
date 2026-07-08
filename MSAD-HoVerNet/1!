@@ -1,0 +1,15 @@
+python run_infer.py \
+--gpu='0,1,3' \
+--nr_types=0 \
+--type_info_path=type_info.json \
+--batch_size=64 \
+--model_mode=original \
+--model_path=/home/data/lyy/HoverNetcheckpoints/logs0827e400NoTP/00/net_epoch=200.tar \
+--nr_inference_workers=8 \
+--nr_post_proc_workers=16 \
+tile \
+--input_dir=/home/data/lyy/NuclearData/selfdata/data2512/ \
+--output_dir=/home/data/lyy/NuclearData/selfdata/r-d25120827e400NTP/ \
+--mem_usage=0.1 \
+--draw_dot \
+--save_qupath
